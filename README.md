@@ -223,8 +223,8 @@ Set at least **8 GB** in Docker Desktop → Settings → Resources → Memory (t
 ### 1. Clone
 
 ```bash
-git clone https://github.com/AleFlu/Big_Data_iot.git
-cd Big_Data_iot
+git clone https://github.com/AleFlu/iot-streaming-pipeline.git
+cd iot-streaming-pipeline
 ```
 
 ### 2. Create `.env`
@@ -395,4 +395,4 @@ Elasticsearch document counts keep increasing throughout (`make check`) — no d
 
 ## Authors
 
-Repository: <https://github.com/AleFlu/Big_Data>
+Repository: <https://github.com/AleFlu/iot-streaming-pipeline>
